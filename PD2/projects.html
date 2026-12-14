@@ -1,369 +1,705 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Project Portfolio Jamal St Lewis">
-        <title>Projects | Jamal St Lewis</title>
-        <link rel="stylesheet" href="styles.css">
-    </head>
 
-    <body>
-        <header class="site-header">
-            <nav class="site-nav" aria-label="Main Navigation">
-                <a class="site-logo" href="index.html">JSL</a>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Projects by Jamal St. Lewis: a Hospital Triage web app (Node.js, Express, PostgreSQL) and a Yatzee dice game.">
+    <title>Projects | Jamal St Lewis</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
 
-                <ul class="nav-links">
-                    <li><a href="index.html" >Home </a></li>
-                    <li><a href="resume.html">Resume</a></li>
-                    <li><a href="projects.html" aria-current="page">Projects</a></li>
-                    <li><a href="https://github.com/GauisCode"
-                        target="_blank"
-                        rel="noopener noreferrer">
+<body>
+    <!-- Main site navigation -->
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Main Navigation">
+            <a class="site-logo" href="index.html">JSL</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="projects.html" aria-current="page">Projects</a></li>
+                <li>
+                    <a href="https://github.com/GauisCode" target="_blank" rel="noopener noreferrer">
                         GitHub
                     </a>
                 </li>
-                </ul>
-            </nav>
-        </header>
-        <main class="standard-page">
-            <section class="page-section">
-                <p class="eyebrow">Portfolio</p>
-                <h1>Projects</h1>
-                <p class="page-intro">
-                    This page will feature a collection of my projects completed throughout both
-                    my academic career and personal learnings. I am currently pursure an interest
-                    in a full-stack skillset including programming, web development, databases,
-                    business systems and some networking.
-                </p>
-                <article class="project-showcase"
-         id="yatzee"
-         aria-labelledby="yatzee-title">
-
-    <header class="project-heading">
-        <p class="eyebrow">Featured Project · CST3106</p>
-        <h2 id="yatzee-title">Yatzee Dice Game</h2>
-
-        <p class="project-summary">
-            My Yatzy game is a single-player web application built with HTML, CSS, and JavaScript. 
-            The application is split between the server and the client. 
-            The client runs in browswer to handle the interface, scoring and the selected held dice. 
-            The server generates the random dice values for the rolled dice and will send it back to the browser interace.
-        </p>
+            </ul>
+        </nav>
     </header>
 
+    <main class="standard-page">
+        <section class="page-section">
+            <p class="eyebrow">Portfolio</p>
+            <h1>Projects</h1>
+            <p class="page-intro">
+                This page features projects from my academic work and personal learning.
+                I am pursuing a full-stack skill set that includes programming, web development,
+                databases, business systems, and some networking.
+            </p>
 
-  
+            <!-- ============================================================
+                                                                                                                                                                                 PROJECT 1: HOSPITAL TRIAGE APP (CST3106 Assignment #3)
+                                                                                                                                                                                 ============================================================ -->
+            <article class="project-showcase" id="hospital-triage" aria-labelledby="triage-title">
 
-    <figure class="project-figure">
-        <a href="Projects/Yatzee/Images/YtzWideFullScreenshot.png">
-            <img
-                class="project-image"
-                src="Projects/Yatzee/Images/YtzWideFullScreenshot.png"
-                alt="Yatzee game interface showing five dice and the scorecard"
-                width="100"
-            >
-        </a>
+                <header class="project-heading">
+                    <p class="eyebrow">Featured Project · CST3106 Assignment #3</p>
+                    <h2 id="triage-title">Hospital Triage App</h2>
 
-        <figcaption>
-            The game interface, including the dice controls and scorecard.
-            Select the image to view it at full size.
-        </figcaption>
-    </figure>
-
-    <section class="project-description"
-             aria-labelledby="yatzee-about-title">
-
-        <h3 id="yatzee-about-title">About the project</h3>
-
-        <p>
-            I developed this game through a series of web development
-            labs for my CST306 Web Development class at Algonquin Colleg. This started as a browser-based application and evolved
-            into a client-server application, with dice rolls generated
-            by a Node.js/Express server.
-        </p>
-
-        <p>
-            Players can roll dice, hold selected dice between rolls,
-            and record results using an interactive scorecard.
-            Dot-based dice faces and rotation animations provide
-            visual feedback.
-        </p>
-    </section>
-    <section aria-labelledby="yatzee-assignment-progression">
-        <h3 id="yatzee-assignment-progression">Progression by assigment</h3>
-
-    <p class="eyebrow">Assignment 1</p>
-    <p>Creation of a single player Yatzee game using an HTML for the UI and Javascript for the gamestate management.</p>
-    <p>Components include:</p>
-    <ul>
-        <li>Game Rules Implementation: Five dice, player selection of specific dice, re-rolling unselected dice, scoring calculation and scoring tracking</li>
-        <li>A user interface with with a game board, a scorecard and buttons for game actions like dice rolling</li>
-        <li>Game state management of rounds, dice rolling logic and gameplay instructions</li>
-        <li>Game ending after a set number of rounds</li>
-        <li>Responisble design for various screen sizes</li>
-        <li>Readme Markdown File</li>
-        <li>Github Submission</li>
-    </ul>
-
-    <p class="eyebrow">Assignment 2</p>
-    <p>Using Node.js and Express for server-side integration by shifting the calculations to the sever. The client-side will still handle presentation and interactions. </p>
-    <p>Components include:</p>
-    <li>
-        <ul>Server Setup using node.js and Express</ul>
-        <ul>API creation and proper HTTP methods (GET, POST, PUT, DELETE)</ul>
-        <ul>Client-side javascript modification to use Fetch API for asynchronous requests</ul>
-        <ul>Server responses update game UI</ul>
-        <ul>Current game-state stored on server</ul>
-        <ul>Server side handles calculations</ul>
-        <ul>Readme Markdown file</ul>
-        <li>Github Submission</li>
-    </li>
-
-    </section>
+                    <p class="project-summary">
+                        The Hospital Triage App is a web application for an emergency department.
+                        Staff sign in, register patients, assign a CTAS priority level, and manage a live
+                        waiting queue and four treatment rooms. Patients check in on their phone with a
+                        visit ID and see their place in the queue and an estimated wait. The app uses
+                        Node.js and Express for the server and PostgreSQL for the database.
+                    </p>
+                </header>
 
 
-    <div class="project-details">
-        <section aria-labelledby="yatzee-features-title">
-            <h3 id="yatzee-features-title">Key features</h3>
+                <figure class="project-figure">
+                    <a href="Projects/HospitalTriage/Images/triage-dashboard.png">
+                        <img class="project-image" src="Screenshots/triage_dashboard.png"
+                            alt="Staff dashboard showing CTAS summary cards, treatment rooms and the waiting room table"
+                            loading="lazy">
+                    </a>
+                    <figcaption>
+                        The staff dashboard with the CTAS summary, treatment rooms and waiting queue.
+                        Select the image to view it at full size.
+                    </figcaption>
+                </figure>
 
-            <ul>
-                <li>Server-generated dice rolls</li>
-                <li>Selectable dice for holding and rerolling</li>
-                <li>Interactive scorecard and running totals</li>
-                <li>Dot-based dice faces and rotation animations</li>
-            </ul>
+                <section class="project-description" aria-labelledby="triage-about-title">
+                    <h3 id="triage-about-title">About the project</h3>
+
+                    <p>
+                        This was a team project for my CST3106 Web Development course, built with
+                        Haotian Li and Manzar Shahaan. The goal was to replace a paper-style waiting list with
+                        a database-backed system. It records every emergency visit, keeps the queue in order,
+                        and tells patients where they stand without exposing anyone else's information.
+                    </p>
+
+                    <p>
+                        A person is stored once in a <code>patients</code> table. Every trip to the
+                        emergency department is a new row in <code>visits</code>, so returning
+                        patients have a full history that staff can review, including past treatment notes.
+                    </p>
+
+                    <!-- Add a sentence here describing your own contribution to the team -->
+                </section>
+
+                <section aria-labelledby="triage-progression-title">
+                    <h3 id="triage-progression-title">Progression by lab and assignment</h3>
+
+                    <p class="eyebrow">Lab 11: Database design</p>
+                    <p>Designed the data model for the app and documented it in an entity-relationship diagram and a
+                        design
+                        document.</p>
+                    <ul>
+                        <li>Entities, attributes, and one-to-many and many-to-many relationships</li>
+                        <li>Lookup tables for CTAS levels and injury types</li>
+                        <li>Design decisions such as separating the person from the visit</li>
+                    </ul>
+
+                    <p class="eyebrow">Lab 12: PostgreSQL</p>
+                    <p>Turned the design into a working PostgreSQL database.</p>
+                    <ul>
+                        <li>DDL script (<code>CREATE TABLE</code>) with keys and constraints</li>
+                        <li>DML sample data and the queries the app relies on</li>
+                    </ul>
+
+                    <p class="eyebrow">Assignment 3: Full application</p>
+                    <p>Connected the database to a Node.js and Express server and a browser front end.</p>
+                    <ul>
+                        <li>REST API endpoints for staff and patients</li>
+                        <li>Staff sign-in and dashboard with queue management</li>
+                        <li>Patient check-in and live wait-time screen</li>
+                    </ul>
+                </section>
+
+                <div class="project-details">
+                    <section aria-labelledby="triage-features-title">
+                        <h3 id="triage-features-title">Key features</h3>
+
+                        <ul>
+                            <li>Staff sign-in with bcrypt-hashed passwords</li>
+                            <li>Patient lookup by health card, name or ID, or registration of a new visitor</li>
+                            <li>CTAS levels 1 to 5 with target times to see a doctor</li>
+                            <li>Live queue with reorder arrows, "over target" filter and level changes</li>
+                            <li>Four treatment rooms, one patient per room</li>
+                            <li>Treated and left actions with treatment notes</li>
+                            <li>Patient check-in and an auto-refreshing wait screen</li>
+                        </ul>
+                    </section>
+
+                    <section aria-labelledby="triage-learning-title">
+                        <h3 id="triage-learning-title">What I learned</h3>
+
+                        <ul>
+                            <li>Designing a relational schema and normalizing data</li>
+                            <li>Enforcing business rules in the database with constraints</li>
+                            <li>Building REST endpoints with Express</li>
+                            <li>Using <code>async</code>/<code>await</code> and the Fetch API for live updates</li>
+                            <li>Writing accessible, privacy-aware interfaces</li>
+                            <li>Working in a team on shared code and a shared database</li>
+                        </ul>
+                    </section>
+                </div>
+
+                <section aria-labelledby="triage-technology-title">
+                    <h3 id="triage-technology-title">Technologies used</h3>
+
+                    <ul class="technology-list">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                        <li>Node.js</li>
+                        <li>Express</li>
+                        <li>PostgreSQL</li>
+                        <li>SQL (DDL and DML)</li>
+                        <li>REST API</li>
+                        <li>Fetch API</li>
+                        <li>bcrypt</li>
+                    </ul>
+                </section>
+
+                <section aria-labelledby="triage-files-title">
+                    <h3 id="triage-files-title">Main files and responsibilities</h3>
+
+                    <p class="eyebrow">server.js</p>
+                    <p>Starts the Express server, parses JSON, serves the static pages, and mounts the
+                        <code>/api/admin</code> and <code>/api/patient</code> routes.
+                    </p>
+
+                    <p class="eyebrow">schema.sql</p>
+                    <p>Creates all tables, constraints and an index, and loads the sample data. It can be re-run at any
+                        time.</p>
+
+                    <p class="eyebrow">db.md</p>
+                    <p>The database design document: entities, attributes, relationships, design decisions and example
+                        queries.</p>
+
+                    <p class="eyebrow">index.html</p>
+                    <p>The staff sign-in page.</p>
+
+                    <p class="eyebrow">dashboard.html and dashboard.js</p>
+                    <p>The staff dashboard. The script loads the queue and rooms, draws them from HTML templates, and
+                        handles
+                        level changes, reordering, closing visits and the new-visit dialog.</p>
+
+                    <p class="eyebrow">register.html and register.js</p>
+                    <p>The patient check-in form, with validation and a call to the patient sign-in endpoint.</p>
+
+                    <p class="eyebrow">wait.html, wait.js and queue.js</p>
+                    <p>The patient wait screen. <code>queue.js</code> holds the wait-estimate rule and the API call.
+                        <code>wait.js</code> decides what to show and redraws it every 15 seconds.
+                    </p>
+
+                    <p class="eyebrow">style.css</p>
+                    <p>One stylesheet for the whole app. Elements are styled by default, and CSS variables control the
+                        theme.</p>
+                </section>
+
+                <section aria-labelledby="triage-design-title">
+                    <h3 id="triage-design-title">Project design</h3>
+
+                    <p>
+                        The app has two sides. Staff pages (sign-in and dashboard) work with the full queue.
+                        The patient pages (check-in and wait) only receive the patient's own visit.
+                        Both sides talk to the same Express server through JSON endpoints.
+                    </p>
+
+                    <p>
+                        The pages use semantic HTML and one shared stylesheet. Page scripts only draw
+                        data and call the API. They do not build SQL or contain database logic.
+                        Wait rules sit in one place, <code>queue.js</code>, so the estimate is easy to change.
+                    </p>
+
+                    <p>
+                        The staff dashboard clones <code>&lt;template&gt;</code> blocks to build rows and cards.
+                        It fills them with <code>textContent</code> rather than <code>innerHTML</code>,
+                        so a patient's name can never run as code.
+                    </p>
+                </section>
+
+                <!-- Replace with your exported ERD -->
+                <figure class="project-figure">
+                    <a href="Screenshots/hospital_schema.png">
+                        <img class="project-image project-image-wide" src="Screenshots/hospital_schema.png"
+                            alt="Entity-relationship diagram of the Hospital Triage database in crow's foot notation">
+                    </a>
+                    <figcaption>
+                        The entity-relationship diagram for the Hospital Triage database.
+                    </figcaption>
+                </figure>
+
+                <section aria-labelledby="triage-database-title">
+                    <h3 id="triage-database-title">Database: PostgreSQL schema</h3>
+
+                    <p>
+                        The database has six tables. <code>patients</code> stores a person once.
+                        <code>visits</code> stores one row per emergency visit. <code>priorities</code>
+                        and <code>injury_types</code> are lookup tables. <code>visit_injuries</code> links
+                        visits to injuries as a many-to-many relationship. <code>staff</code> holds the
+                        sign-in accounts.
+                    </p>
+
+                    <p class="eyebrow">Rules enforced by the database</p>
+                    <ul>
+                        <li>Pain level must be between 0 and 10, and CTAS level between 1 and 5.</li>
+                        <li>Status must be <code>waiting</code>, <code>in_progress</code> or <code>closed</code>.</li>
+                        <li>A visit has a room only while it is in progress, and a queue position only while it is
+                            waiting.</li>
+                        <li>A partial unique index allows only one in-progress patient per room.</li>
+                        <li>The health card number is unique but optional, for patients without a card.</li>
+                        <li>Times use <code>TIMESTAMPTZ</code>, so waits stay correct across time zones.</li>
+                    </ul>
+
+                    <p class="eyebrow">Example query</p>
+                    <p>The staff queue joins visits, patients and priorities, and groups the injuries into one
+                        text column. The result is ordered by the staff-arranged queue position:</p>
+
+                    <pre><code>
+                        SELECT v.visit_id, p.first_name, p.last_name, v.ctas_level,
+                        COALESCE(string_agg(DISTINCT it.name, ', '), '') AS injuries
+                        FROM visits v
+                        JOIN patients p ON p.patient_id = v.patient_id
+                        LEFT JOIN visit_injuries vi ON vi.visit_id = v.visit_id
+                        LEFT JOIN injury_types it ON it.injury_type_id = vi.injury_type_id
+                        WHERE v.status = 'waiting'
+                        GROUP BY v.visit_id, p.first_name, p.last_name, v.ctas_level, v.queue_position
+                        ORDER BY v.queue_position NULLS LAST;</code></pre>
+                </section>
+
+                <section aria-labelledby="triage-server-title">
+                    <h3 id="triage-server-title">Server: Express REST API</h3>
+
+                    <p>
+                        The server is built with Node.js and Express. The browser calls it with the Fetch API
+                        through a single <code>request()</code> helper that sends JSON, reads the response and
+                        throws readable errors.
+                    </p>
+
+                    <ul>
+                        <li><code>POST /api/admin/signin</code> signs staff in.</li>
+                        <li><code>GET /api/admin/queue</code> lists waiting visits.</li>
+                        <li><code>POST /api/admin/visits</code> creates a visit.</li>
+                        <li><code>PATCH /api/admin/visits/:id/...</code> changes level, moves a visit, or closes it.
+                        </li>
+                        <li><code>POST /api/patient/signin</code> checks a patient in.</li>
+                        <li><code>GET /api/patient/wait/:visitId</code> returns only that patient's own place and wait.
+                        </li>
+                    </ul>
+
+                    <p>
+                        The dashboard reloads the queue every 30 seconds and the patient screen every 15 seconds.
+                        The dashboard pauses its refresh while a dialog is open or a field is being edited, so staff
+                        do not lose what they are typing.
+                    </p>
+                </section>
+
+                <section aria-labelledby="triage-async-title">
+                    <h3 id="triage-async-title">Asynchronous JavaScript</h3>
+
+                    <p>The dashboard loads the queue and the rooms at the same time with <code>Promise.all()</code>:</p>
+
+                    <pre><code>const [queueData, roomsData] = await Promise.all([getQueue(), getRooms()]);</code></pre>
+
+                    <p>
+                        Every user action follows the same pattern. The page calls the API, waits for the
+                        result, reloads the data, and then announces the change to screen readers.
+                    </p>
+                </section>
+
+                <section aria-labelledby="triage-accessibility-title">
+                    <h3 id="triage-accessibility-title">Accessibility features</h3>
+
+                    <ul>
+                        <li>A skip link that appears when a keyboard user presses Tab.</li>
+                        <li>Every input is wrapped in a label, and icon-style buttons have <code>aria-label</code> text.
+                        </li>
+                        <li>Error messages use <code>role="alert"</code>.</li>
+                        <li>A <code>role="status"</code> region announces queue changes to screen readers.</li>
+                        <li>CTAS levels always show their name as text, so colour is never the only signal.</li>
+                        <li>Visible focus outlines, <code>aria-pressed</code> on filter buttons, and a native
+                            <code>&lt;dialog&gt;</code>.
+                        </li>
+                        <li>Support for forced-colours mode and reduced motion.</li>
+                    </ul>
+                </section>
+
+                <section aria-labelledby="triage-errors-title">
+                    <h3 id="triage-errors-title">Error handling</h3>
+
+                    <p>
+                        Forms check input in the browser first. The visit ID field accepts digits only, and the
+                        pain level must be 0 to 10. The server's response then decides the result. Check-in
+                        treats a 400 or 401 response differently from a network failure, and the submit button
+                        is disabled while a request is running so it cannot be sent twice.
+                    </p>
+
+                    <p>
+                        If saving fails, the dashboard shows a plain-language message and keeps the page usable.
+                        If the server reports that all rooms are full, the dashboard reloads to match the
+                        database. Marking a patient as treated or left asks for confirmation first.
+                        The database constraints act as a last line of defence against invalid data.
+                    </p>
+                </section>
+
+                <div class="button-group">
+                    <!-- Replace with the actual GitHub folder URL -->
+                    <a class="button button-primary" href="https://github.com/GauisCode/REPLACE-WITH-TRIAGE-REPO">
+                        View Source Code
+                    </a>
+                </div>
+
+                <p class="project-note">
+                    Screenshots show the local application using made-up sample data.
+                    A live version is not linked yet.
+                </p>
+            </article>
+
+            <!-- ============================================================
+             PROJECT 2: YATZEE DICE GAME (CST3106 Assignments 1 and 2)
+            ============================================================ -->
+            <article class="project-showcase" id="yatzee" aria-labelledby="yatzee-title">
+
+                <header class="project-heading">
+                    <p class="eyebrow">Project · CST3106</p>
+                    <h2 id="yatzee-title">Yatzee Dice Game</h2>
+
+                    <p class="project-summary">
+                        My Yatzy game is a single-player web application built with HTML, CSS, and JavaScript.
+                        The application is split between the server and the client.
+                        The client runs in the browser to handle the interface, scoring and the selected held dice.
+                        The server generates the random dice values for the rolled dice and sends them back to the
+                        browser.
+                    </p>
+                </header>
+
+                <figure class="project-figure">
+                    <a href="Projects/Yatzee/Images/YtzWideFullScreenshot.png">
+                        <img class="project-image" src="Projects/Yatzee/Images/YtzWideFullScreenshot.png"
+                            alt="Yatzee game interface showing five dice and the scorecard" width="100">
+                    </a>
+
+                    <figcaption>
+                        The game interface, including the dice controls and scorecard.
+                        Select the image to view it at full size.
+                    </figcaption>
+                </figure>
+
+                <section class="project-description" aria-labelledby="yatzee-about-title">
+                    <h3 id="yatzee-about-title">About the project</h3>
+
+                    <p>
+                        I developed this game through a series of web development
+                        labs for my CST3106 Web Development class at Algonquin College. This started as a
+                        browser-based application and evolved into a client-server application, with dice rolls
+                        generated by a Node.js/Express server.
+                    </p>
+
+                    <p>
+                        Players can roll dice, hold selected dice between rolls,
+                        and record results using an interactive scorecard.
+                        Dot-based dice faces and rotation animations provide
+                        visual feedback.
+                    </p>
+                </section>
+
+                <section aria-labelledby="yatzee-assignment-progression">
+                    <h3 id="yatzee-assignment-progression">Progression by assignment</h3>
+
+                    <p class="eyebrow">Assignment 1</p>
+                    <p>Creation of a single-player Yatzee game using HTML for the UI and JavaScript for game-state
+                        management.</p>
+                    <p>Components include:</p>
+                    <ul>
+                        <li>Game rules implementation: five dice, player selection of specific dice, re-rolling
+                            unselected dice,
+                            scoring calculation and score tracking</li>
+                        <li>A user interface with a game board, a scorecard and buttons for game actions like dice
+                            rolling</li>
+                        <li>Game state management of rounds, dice rolling logic and gameplay instructions</li>
+                        <li>Game ending after a set number of rounds</li>
+                        <li>Responsive design for various screen sizes</li>
+                        <li>README Markdown file</li>
+                        <li>GitHub submission</li>
+                    </ul>
+
+                    <p class="eyebrow">Assignment 2</p>
+                    <p>Using Node.js and Express for server-side integration by shifting the calculations to the server.
+                        The client side still handles presentation and interactions.</p>
+                    <p>Components include:</p>
+                    <ul>
+                        <li>Server setup using Node.js and Express</li>
+                        <li>API creation and proper HTTP methods (GET, POST, PUT, DELETE)</li>
+                        <li>Client-side JavaScript modified to use the Fetch API for asynchronous requests</li>
+                        <li>Server responses update the game UI</li>
+                        <li>Current game state stored on the server</li>
+                        <li>Server side handles calculations</li>
+                        <li>README Markdown file</li>
+                        <li>GitHub submission</li>
+                    </ul>
+                </section>
+
+                <div class="project-details">
+                    <section aria-labelledby="yatzee-features-title">
+                        <h3 id="yatzee-features-title">Key features</h3>
+
+                        <ul>
+                            <li>Server-generated dice rolls</li>
+                            <li>Selectable dice for holding and rerolling</li>
+                            <li>Interactive scorecard and running totals</li>
+                            <li>Dot-based dice faces and rotation animations</li>
+                        </ul>
+                    </section>
+
+                    <section aria-labelledby="yatzee-learning-title">
+                        <h3 id="yatzee-learning-title">What I learned</h3>
+
+                        <ul>
+                            <li>Managing game state with JavaScript</li>
+                            <li>Separating game logic from interface updates</li>
+                            <li>Requesting data from an Express endpoint</li>
+                            <li>Using jQuery for visual effects</li>
+                        </ul>
+                    </section>
+                </div>
+
+                <section aria-labelledby="yatzee-technology-title">
+                    <h3 id="yatzee-technology-title">Technologies used</h3>
+
+                    <ul class="technology-list">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                        <li>jQuery</li>
+                        <li>Node.js</li>
+                        <li>Express</li>
+                    </ul>
+                </section>
+
+                <section aria-labelledby="yatzee-main-files-title">
+                    <h3 id="yatzee-main-files-title">Main files and responsibilities</h3>
+
+                    <p class="eyebrow">index.html</p>
+                    <p>Page structure and main interface constructed in HTML and JavaScript.
+                        It houses the event handlers, scorecard, dice drawing and animation components.</p>
+
+                    <p class="eyebrow">YatzeeStyles.css</p>
+                    <p>The stylesheet that determines the colours, layouts and appearance for the interface and its
+                        components.</p>
+
+                    <p class="eyebrow">YatzeeDice.js</p>
+                    <p>Controls the dice calculations and values.
+                        It stores the dice values, hold states, requests values from the server and resets the dice.</p>
+
+                    <p class="eyebrow">YatzeeEngine.js</p>
+                    <p>Regulates the scoring by validating the dice and scoring values, calculating the scores and
+                        bonuses,
+                        and checking scorecard completion.</p>
+
+                    <p class="eyebrow">YatzeeGame.js</p>
+                    <p>Handles the turn tracking, roll count and game termination.</p>
+
+                    <p class="eyebrow">server.js</p>
+                    <p>The Express server is housed here and generates the dice-roll values.</p>
+                </section>
+
+                <section aria-labelledby="yatzee-html">
+                    <h3 id="yatzee-html">HTML page design</h3>
+                    <p>HTML provides the structure of the game. The page uses elements such as header, main, section,
+                        and footer
+                        to organize the content. The main interface contains a dice-and-controls panel, a scorecard
+                        panel, and
+                        instructions explaining how to play.</p>
+                    <p>The dice and game controls use actual button elements. The scorecard uses a table with a caption,
+                        column
+                        headings, and rows for totals. JavaScript creates the scoring-category rows when the page first
+                        loads,
+                        using the category information stored in YatzeeEngine.js. This avoids manually writing a
+                        separate HTML
+                        row for every category.</p>
+                </section>
+
+                <section aria-labelledby="yatzee-javascript">
+                    <h3 id="yatzee-javascript">JavaScript: game logic and interface updates</h3>
+
+                    <p>The game uses three JavaScript classes: YatzeeDice, YatzeeEngine, and YatzeeGame. Each class
+                        groups
+                        related information and functions together.</p>
+
+                    <p class="eyebrow">YatzeeDice</p>
+                    <p>This class stores two arrays. The first contains all five dice values.
+                        The second contains a boolean value for each die to indicate whether it should be held during
+                        the
+                        next roll.</p>
+
+                    <p class="eyebrow">YatzeeEngine</p>
+                    <p>This class contains the scoring rules.
+                        It calculates category scores, records selections, adds bonuses, and checks whether all
+                        categories
+                        have been filled. Unused categories are stored as null, while 0 indicates a used category that
+                        provides zero points.</p>
+
+                    <p class="eyebrow">YatzeeGame</p>
+                    <p>This class coordinates YatzeeEngine and YatzeeDice. It tracks the current round, number of rolls,
+                        total score and game-over state. It also prevents actions such as rolling more than three times
+                        in
+                        a turn or selecting a score before rolling.</p>
+
+                    <p>JavaScript controls the game logic and updates the interface. The code is split into several
+                        files,
+                        each with a specific purpose. The main index.html file contains event handlers for user
+                        interactions,
+                        such as rolling dice, holding dice, and recording scores.</p>
+                </section>
+
+                <section aria-labelledby="yatzee-animation">
+                    <h3 id="yatzee-animation">Animation and gameplay</h3>
+
+                    <p class="eyebrow">Event Handlers</p>
+                    <p>Event handlers connect player actions to game methods:</p>
+
+                    <ul class="event-handler-list">
+                        <li>Selecting Roll Dice starts the animation and dice request.</li>
+                        <li>Selecting a die changes whether it is held.</li>
+                        <li>Selecting an available score box records the score and ends the turn.</li>
+                        <li>Selecting New Game resets the game, with a confirmation prompt if progress has been made.
+                        </li>
+                    </ul>
+                    <p class="eyebrow">jQuery</p>
+                    <p>jQuery helps draw each die by adding span elements for the dots.
+                        CSS positions those dots to represent values from one to six.
+                        It also updates classes, attributes, and disabled states.</p>
+                    <p>The visual dice animation uses jQuery's <code>.animate()</code> method to change an angle over
+                        600 milliseconds. During each animation step, the code applies a CSS
+                        <code>transform: rotate(...)</code> to the die. Held dice are excluded from this animation.
+                    </p>
+                </section>
+
+                <section aria-labelledby="yatzee-server">
+                    <h3 id="yatzee-server">Server: generating random dice rolls</h3>
+
+                    <p>
+                        The server uses Node.js and Express. It provides a GET endpoint
+                        called <code>/roll-dices</code>, which generates five random
+                        integers between one and six using
+                        <code>Math.floor(Math.random() * 6) + 1</code>.
+                        The server returns these values as a JSON array.
+                    </p>
+
+                    <p>
+                        The browser requests these values using the Fetch API.
+                        The server generates five values for each request, but the
+                        client only replaces the values of dice that are not held.
+                    </p>
+
+                    <p>
+                        This demonstrates communication between a browser and a server.
+                        However, scoring and game state are still managed in the browser,
+                        so server-generated rolls alone do not prevent client-side
+                        manipulation.
+                    </p>
+                </section>
+
+                <section aria-labelledby="yatzee-css-layout">
+                    <h3 id="yatzee-css-layout">CSS: appearance and responsive layout</h3>
+
+                    <p>CSS controls how the game looks. The stylesheet defines reusable values in <code>:root</code>,
+                        including green and gold colours, spacing sizes, rounded corners, and shadows. These CSS
+                        variables
+                        are then reused throughout the stylesheet. For example, <code>var(--green)</code> supplies the
+                        same
+                        green colour to multiple interface elements.</p>
+
+                    <p>Flexbox arranges the dice and controls, wrapping when necessary. Score boxes also have different
+                        appearances depending on whether they are unused, a selectable preview option, recorded or
+                        unavailable.</p>
+                </section>
+
+                <section aria-labelledby="api-json-async">
+                    <h3 id="api-json-async">Use of Fetch API, JSON and asynchronous JavaScript</h3>
+                    <p>The program uses the Fetch API to request dice values:</p>
+
+                    <pre><code>
+                        const response = await fetch("/roll-dices");
+                        const serverDiceValues = await response.json();</code></pre>
+                    <p>The code requests dice values in JSON format using <code>async</code> and <code>await</code>.
+                        One application of this is the <code>Promise.all()</code> method,
+                        which waits for all five dice to finish their rotation animation before updating the interface
+                        with the new values.</p>
+                </section>
+
+                <section aria-labelledby="yatzee-scoring">
+                    <h3 id="yatzee-scoring">Scoring techniques</h3>
+                    <p>The scoring engine uses arrays, objects, loops, and array methods to evaluate the dice.</p>
+                    <ul>
+                        <li><code>reduce()</code> to add dice values and calculate subtotals.</li>
+                        <li><code>every()</code> to check that all dice satisfy a condition.</li>
+                        <li><code>some()</code> to check whether a matching count or available category exists.</li>
+                        <li><code>Set</code> to remove duplicate values when checking a small straight.</li>
+                        <li><code>sort()</code> to arrange values for straight detection.</li>
+                    </ul>
+                </section>
+
+                <section aria-labelledby="yatzee-accessibility">
+                    <h3 id="yatzee-accessibility">Accessibility features</h3>
+                    <ul class="accessibility-list">
+                        <li>Native buttons for game actions.</li>
+                        <li><code>aria-pressed</code> to indicate whether a die is held.</li>
+                        <li>Updated <code>aria-label</code> values describing dice and score buttons.</li>
+                        <li><code>role="status"</code> for changing game messages.</li>
+                        <li>Table captions and heading scopes.</li>
+                        <li>Visible keyboard-focus outlines.</li>
+                    </ul>
+                </section>
+
+                <figure class="project-figure">
+                    <a href="Projects/Yatzee/Images/YtzSlimFullScreenshot.png">
+                        <img class="project-image" src="Projects/Yatzee/Images/YtzSlimFullScreenshot.png"
+                            alt="Yatzee game in progress with selected dice and recorded scores in a slimmer mobile view"
+                            loading="lazy">
+                    </a>
+
+                    <figcaption>
+                        Yatzee game in progress with selected dice and recorded scores in a slimmer mobile view.
+                    </figcaption>
+                </figure>
+
+                <section aria-labelledby="error-handling">
+                    <h3 id="error-handling">Error handling</h3>
+                    <p>The dice request checks <code>response.ok</code> before using the response. If the request fails,
+                        the
+                        dice class returns false, and the game displays a message explaining that it could not roll the
+                        dice.
+                        A failed request does not increase the roll counter.</p>
+                    <p>The scoring engine also checks that a dice array contains exactly five integers between one and
+                        six.
+                        Before recording a score, it verifies that the category exists, has not already been used, and
+                        is
+                        allowed under the implemented Joker rules.</p>
+                </section>
+
+                <div class="button-group">
+                    <a class="button button-primary" href="https://github.com/GauisCode/cst3106_labs/tree/main/Lab7">
+                        View Source Code
+                    </a>
+                </div>
+
+                <p class="project-note">
+                    Screenshots show the local application. A live playable
+                    version is not linked yet.
+                </p>
+            </article>
         </section>
+    </main>
+    <!-- Site footer -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Jamal St. Lewis &middot; CST3106 Portfolio</p>
+    </footer>
+</body>
 
-        <section aria-labelledby="yatzee-learning-title">
-            <h3 id="yatzee-learning-title">What I learned</h3>
-
-            <ul>
-                <li>Managing game state with JavaScript</li>
-                <li>Separating game logic from interface updates</li>
-                <li>Requesting data from an Express endpoint</li>
-                <li>Using jQuery for visual effects</li>
-            </ul>
-        </section>
-
-        
-
-
-
-    </div>
-
-        <section aria-labelledby="yatzee-technology-title">
-            <h3 id="yatzee-technology-title">Technologies used</h3>
-        
-            <ul class="technology-list">
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li>jQuery</li>
-                <li>Node.js</li>
-                <li>Express</li>
-            </ul>
-        </section>
-    <section aria-labelledby="yatzee-main-files-title">
-        <h3 id="yatzee-main-files-title">Main files and responsibilities</h3>
-    
-        
-        <p class="eyebrow">index.html</p>
-        <p>Page structure and main interface constructed in HTML & Javascript.
-        It houses the event handlers, score card, dice drawing and animation components</p>
-
-
-
-        <p class="eyebrow">YatzeeStyles.CSS</p>
-        <p>The stylesheet that determines the colours, layouts and appearance for the interface and its components</p>
-
-        <p class="eyebrow">YatzeeDice.js</p>
-        <p>Controls the dice calculations and values. 
-            It will store the dice values, hold dice states, request values from the server adn reset the dice</p>
-
-        <p class="eyebrow">YatzeeEngine.js</p>
-        <p>Regulates the scoring by validating the dice and scoring values, calculating the scores and bonuses, as well as scorecard completion</p>
-
-        <p class="eyebrow">YatzeeGame.js</p>
-        <p>Handles the turn tracking, roll count and game termination</p>
-
-        <p class="eyebrow">server.js</p>
-        <p>The express server is houses here and runs the dice-roll value calculations</p>
-
-    </section>
-    <section aria-labelledby="yatzee-html">
-        <h3 id="yatzee-html">HTML Page Design</h3>
-        <p>HTML provides the structure of the game. The page uses elements such as Header, Main, Section, and Footer to organize the content. 
-            The main interface contains a dice-and-controls panel, a scorecard panel, and instructions explaining how to play.</p>
-        <p>The dice and game controls use actual Button elements. The scorecard uses a table with a caption, column headings, and
-            rows for totals. JavaScript creates the scoring-category rows when the page first loads, using the category
-            information stored in YatzeeEngine.js. This avoids manually writing a separate HTML row for every category</p>
-    </section>
-    <section aria-labelledby="yatzee-javascript">
-        <h3 id="yatzee-javascript">JavaScript: game logic and interface updates</h3>
-
-        <p>The game uses three JavaScript classes: YatzeeDice, YatzeeEngine, and YatzeeGame. Each class groups related information
-        and functions together.</p>
-
-        <p class="eyebrow">YatzeeDice</p>
-        <p>This calss stores two different arrays. The first contains all five dice values.
-            The second contains a boolean values for each dice to indicate whether it should be held or kept during the next
-            roll. </p>
-
-        <p class="eyebrow">YatzeeEngine</p>
-        <p>This class contains the scoring rules. 
-            It calculates category scores, records selections, adds bonuses, and checks whether all categories have been filled.
-            Any unused and available categories are stores as null, while 0 indicates a used category that provides zero points.</p>
-        
-        <p class="eyebrow">YatzeeGame</p>
-        <p>This class coordinates the other two YatzeeEngine and YatzeeDice classes. It tracks the current round, number of rolls, total score, game-over
-        state. It also prevents actions such as rolling more than three times in a turn or selecting a score before rolling.</p>
-
-        
-
-
-        <p>JavaScript controls the game logic and updates the interface. The code is split into several files, each with a specific purpose. 
-            YatzeeDice.js manages the dice values and holds, YatzeeEngine.js handles scoring, and YatzeeGame.js tracks turns and rolls. 
-            The main index.html file contains event handlers for user interactions, such as rolling dice, holding dice, and recording scores.</p>
-    </section>
-
-    <section aria-labelledby="yatzee-animation">
-        <h3 id="yatzee-animation">Animation and Gamplay</h3>
-
-        <p class="eyebrow">Event Handlers</p>
-        <p>Event handlers connect player actions to game methods:</p>
-
-        <ul class="event-handler-list">
-            <li>Selecting Roll Dice starts the animation and dice request.</li>
-            <li>Selecting a die changes whether it is held.</li>
-            <li>Selecting an available score box records the score and ends the turn.</li>
-            <li>Selecting New Game resets the game, with a confirmation prompt if progress has been made</li>
-        </ul>
-        <p class="eyebrow">JQuery</p>
-        <p> We use JQuery helps draw each die by adding span elements for the dots.
-             CSS positions those dots to represent values from one to six. 
-             It also updates classes, attributes, and disabled states.</p>
-        <p>The visual dice animation uses jQuery’s .animate() method to change an angle over 600 milliseconds. During each animation step,
-        the code applies a CSS transform: rotate(...) to the die. Held dice are excluded from this animation.</p>
-    
-    
-    </section>
-
-    <section aria-labelledby="yatzee-server">
-        <h3 id="yatzee-server">Server: generating random dice rolls</h3>
-    
-        <p>
-            The server uses Node.js and Express. It provides a GET endpoint
-            called <code>/roll-dices</code>, which generates five random
-            integers between one and six using
-            <code>Math.floor(Math.random() * 6) + 1</code>.
-            The server returns these values as a JSON array.
-        </p>
-    
-        <p>
-            The browser requests these values using the Fetch API.
-            The server generates five values for each request, but the
-            client only replaces the values of dice that are not held.
-        </p>
-    
-        <p>
-            This demonstrates communication between a browser and a server.
-            However, scoring and game state are still managed in the browser,
-            so server-generated rolls alone do not prevent client-side
-            manipulation.
-        </p>
-    </section>
-     <section aria-labelledby="yatzee-css-layout">
-        <h3 id="yatzee-css-layout">CSS: appearance and responsive layout</h3>
-
-
-        <p>CSS controls how the game looks. The stylesheet defines reusable values in :root, including green and gold colours,
-        spacing sizes, rounded corners, and shadows. These CSS variables are then reused throughout the stylesheet. For example,
-        var(--green) supplies the same green colour to multiple interface elements.</p>
-
-        <p>The stylesheet applies different appearances and/or techniques to different elements. 
-            Flexbox is used to arrange specifically the dice and controls but for wrapping when necessary. 
-            Scoreboxes also have different appearance based on whether they are unused, a selectable preview option, recorded or unavailable. </p>
-    </section>
-    <section aria-labelledby="api-json-async">
-        <h3 id="api-json-async">Use of Fetch API, JSON and Asynchronous javascript</h3>
-        <p>The program uses the following Fetch API to request Dice Values:</p>
-        
-        <pre><code>const response = await fetch("/roll-dices");
-        const serverDiceValues = await response.json();</code></pre>
-        <p>The code uses requests dice values in JSON format with an asynchronous application of await & async.
-            One application of this is the Promise.all() method, 
-            which waits for all five dice to finish their rotation animation before updating the interface with the new values.
-        </p>
-    </section>
-<section aria-labelledby="yatzee-scoring">
-    <h3 id="yatzee-scoring">Scoring techniques</h3>
-        <p>The scoring engine uses arrays, objects, loops, and array methods to evaluate the dice.</p>
-        <ul>
-            <li>reduce() to add dice values and calculate subtotals.</li>
-            <li>every() to check that all dice satisfy a condition.</li>
-            <li>some() to check whether a matching count or available category exists.</li>
-            <li>Set to remove duplicate values when checking a small straight.</li>
-            <li>sort() to arrange values for straight detection.</li>
-        </ul>
-    </section>
-
-    <section aria-labelledby="yatzee-accessibility">
-        <h3 id="yatzee-accessibility">Accessbility Features</h3>
-        <ul class="Acessibility-list">
-            <li>Native buttons for game actions.</li>
-            <li>aria-pressed to indicate whether a die is held.</li>
-            <li>Updated aria-label values describing dice and score buttons.</li>
-            <li>role="status" for changing game messages.</li>
-            <li>Table captions and heading scopes.</li>
-            <li>Visible keyboard-focus outlines.</li>
-        </ul>
-    </section>
-
-
-
-
-    <figure class="project-figure">
-        <a href="Projects/Yatzee/Images/YtzSlimFullScreenshot.png">
-            <img
-                class="project-image"
-                src="Projects/Yatzee/Images/YtzSlimFullScreenshot.png"
-                alt="Yatzee game in progress with selected dice and recorded scores in a slimmer mobile view"
-                loading="lazy"
-            >
-        </a>
-
-        <figcaption>
-        Yatzee game in progress with selected dice and recorded scores in a slimmer mobile view
-        </figcaption>
-    </figure>
-
-    <section aria-labelledby="error-handling">
-        <h3 id="error-handling">Error handling</h3>
-        <p>The dice request checks response.ok before using the response. If the request fails, the dice class returns false, and
-        the game displays a message explaining that it could not roll the dice. A failed request does not increase the roll
-        counter.</p>
-        <p>The scoring engine also checks that a dice array contains exactly five integers between one and six. Before recording a
-        score, it verifies that the category exists, has not already been used, and is allowed under the implemented Joker rules</p>
-    </section>
-    <div class="button-group">
-        <!-- Replace this placeholder with the actual GitHub folder URL. -->
-        <a class="button button-primary"
-           href="https://github.com/GauisCode/cst3106_labs/tree/main/Lab7">
-            View Source Code
-        </a>
-    </div>
-
-    <p class="project-note">
-        Screenshots show the local application. A live playable
-        version is not linked yet.
-    </p>
-
-</article>
-            </section>
-        </main>
-        <footer class="site-footer"> 
-            <p>© 2026 Jamal St. Lewis · CST3106 Portfolio</p>
-        </footer>
-    </body>
 </html>

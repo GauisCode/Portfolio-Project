@@ -561,12 +561,16 @@ Project showcases
 
 .project-image {
     display: block;
-    width: auto;
-    max-width: auto;
-    height: auto;
+    width: 100%;          /* fill the card, never wider */
+    max-width: 100%;      /* "auto" is not valid here; 100% is */
+    height: auto;         /* keep the aspect ratio */
     margin-inline: auto;
     border: 1px solid var(--border);
     border-radius: var(--radius);
+}
+
+.project-image-wide {
+    width: 100%;
 }
 
 .project-figure figcaption {
@@ -626,8 +630,8 @@ Project showcases
 
 .project-preview-image {
     display: block;
-    width: auto;
-    max-width: auto;
+    width: 100%;
+    max-width: 100%;
     height: auto;
     margin: 0 auto var(--space-md);
     border: 1px solid var(--border);
